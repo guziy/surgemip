@@ -19,8 +19,12 @@ surgemip = { path = ".", editable = true }
 [tool.pixi.tasks]
 twl = "ord_soumet scripts/submit.sh -jn surgemip-twl -cpus 200 -cm 500G -args ./run_all_twl.sh"
 surge = "ord_soumet scripts/submit.sh -jn surgemip-surge -cpus 200 -cm 500G -args ./run_all_surge.sh"
+tides = "ord_soumet scripts/submit.sh -jn surgemip-tides -mach ppp7 -cpus 200 -cm 500G -args ./run_all_tides.sh"
+surge_flt_lowfreq = "ord_soumet scripts/submit.sh -jn surgemip-surge-flt-lowfreq -cpus 200 -cm 500G -args ./run_all_filter_surge.sh"
 convert_gtsm = "ord_soumet scripts/submit_pyscript.sh -jn surgemip-convert-gtsm  -args ${PIXI_PROJECT_ROOT} src/loadprogs/tools/surgemip_convert_gtsm_nc_to_convention.py"
 convert_adcirc_cfsv2 = "ord_soumet scripts/submit_pyscript.sh -jn surgemip-convert-adcirc-cfsv2  -args ${PIXI_PROJECT_ROOT} src/loadprogs/tools/surgemip_convert_nc_to_convention_gen.py"
+convert_google_50km = "ord_soumet scripts/submit_pyscript.sh -jn surgemip-convert-google-50km  -args ${PIXI_PROJECT_ROOT} src/loadprogs/tools/surgemip_google_zarr_to_convention.py"
+order_stations="ord_soumet scripts/submit_pyscript.sh -jn surgemip-order  -args ${PIXI_PROJECT_ROOT} src/surge_validation/utils/geo/station_utils.py"
 
 [tool.pixi.tasks.surge_daily_max]
 cmd = "ord_soumet scripts/submit.sh -jn surgemip-surge-dailymax -cpus 200 -cm 500G -args ./run_all_surge_dailymax.sh"
@@ -32,6 +36,14 @@ netcdf4 = ">=1.7.4,<2"
 dask = ">=2026.8.0,<2027"
 ipython = ">=9.17.1,<10"
 cartopy = ">=0.26.0,<0.27"
+zarr = ">=3.4.1,<4"
+pytz = ">=2026.5,<2027"
+pyresample = ">=1.35.0,<2"
+geopandas = ">=1.2.0,<2"
+searoute = ">=1.6.0,<2"
+python-igraph = ">=1.0.0,<2"
+networkx = ">=3.7,<4"
+pip = ">=26.2.2,<27"
 
 
 [tool.pixi.feature.dev.dependencies]

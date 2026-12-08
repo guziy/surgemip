@@ -6,6 +6,8 @@
 cd  ~/Python/surgemip
 . ~/.profile_python3
 
+export NUMEXPR_NUM_THREADS="${NUMEXPR_NUM_THREADS:-1}"
+
 script=${1:-./run_all_twl.sh}
 
-${script}
+bash ${script}

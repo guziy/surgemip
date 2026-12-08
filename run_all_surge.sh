@@ -21,7 +21,13 @@ echo "${label_to_merged_loadprogs_outfile[@]}" | tr ' ' '\n'
 rm -f ${label_to_merged_loadprogs_outfile[@]}
 
 for y in $(seq ${y_beg} ${y_end}); do
-    bash ./run_chunk.sh ${y}010100 ${y}123123
+    if bash ./run_chunk.sh ${y}010100 ${y}123123; then
+        :
+    else
+        status=$?
+        echo "Chunk for ${y} failed with status ${status}; stopping." >&2
+        exit "${status}"
+    fi
 done
 
 
