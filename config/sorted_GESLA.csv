@@ -1,0 +1,551 @@
+StationNumber,Subregion,OrigIndex,station_id
+1,Americas,336,prudhoe_bay_ak-579a-usa-uhslc
+2,Americas,267,red_dog_dock-9491094-usa-noaa
+3,Americas,208,nome_ak-595a-usa-uhslc
+4,Americas,370,village_cove-9464212-usa-noaa
+5,Americas,260,atka-9461710-usa-noaa
+6,Americas,259,adak_alaska-040a-usa-uhslc
+7,Americas,223,nikolski-9462450-usa-noaa
+8,Americas,42,dutch_harbor_ak-041b-usa-uhslc
+9,Americas,277,king_cove-9459881-usa-noaa
+10,Americas,116,sand_point_ak-574a-usa-uhslc
+11,Americas,271,alitak-9457804-usa-noaa
+12,Americas,108,kodiak_isl_alaska-039a-usa-uhslc
+13,Americas,284,anchorage-9455920-usa-noaa
+14,Americas,255,nikiski-9455760-usa-noaa
+15,Americas,189,seldovia-9455500-usa-noaa
+16,Americas,34,seward_ak-560c-usa-uhslc
+17,Americas,33,cordova_alaska-583b-usa-uhslc
+18,Americas,119,yakutat_ak-570a-usa-uhslc
+19,Americas,178,elfin_cove-9452634-usa-noaa
+20,Americas,21,sitka_ak-559a-usa-uhslc
+21,Americas,186,port_alexander-9451054-usa-noaa
+22,Americas,442,henslung_cove-9958-can-meds
+23,Americas,175,ketchikan_ak-571a-usa-uhslc
+24,Americas,13,prince_rupert-540a-can-uhslc
+25,Americas,143,queen_charlotte_city-9850-can-meds
+26,Americas,526,bonilla_island_bc-9227-can-meds
+27,Americas,507,rose_harbour_bc-9713-can-meds
+28,Americas,206,bella_bella_bc-8976-can-meds
+29,Americas,69,winter_harbour_bc-8735-can-meds
+30,Americas,144,campbell_river_bc-8074-can-meds
+31,Americas,458,port_alberni_bc-8575-can-meds
+32,Americas,145,new_westminster_bc-7654-can-meds
+33,Americas,467,stillaguamish_river_near_stanwood_wa-12170300-usa-usgs
+34,Americas,6,victoria_bc-543a-can-uhslc
+35,Americas,184,tofino-542a-can-uhslc
+36,Americas,17,neah_bay_wa-558a-usa-uhslc
+37,Americas,194,westport-9441102-usa-noaa
+38,Americas,12,astoria_or-572a-usa-uhslc
+39,Americas,32,south_beach_or-592a-usa-uhslc
+40,Americas,35,charleston_or-575a-usa-uhslc
+41,Americas,535,rogue_river_at_hwy_101_bridge_at_wedderburn_or-14378430-usa-usgs
+42,Americas,20,crescent_city_ca-556a-usa-uhslc
+43,Americas,38,humboldt_bay_ca-576a-usa-uhslc
+44,Americas,46,arena_cove_ca-573a-usa-uhslc
+45,Americas,1,san_francisco_ca-551a-usa-uhslc
+46,Americas,36,monterey_ca-555a-usa-uhslc
+47,Americas,27,port_san_luis_ca-565a-usa-uhslc
+48,Americas,438,harvest_oil_p_ca-594a-usa-uhslc
+49,Americas,52,santa_barbara_ca-577a-usa-uhslc
+50,Americas,10,los_angeles_ca-567a-usa-uhslc
+51,Americas,4,san_diego_ca-569a-usa-uhslc
+52,Americas,530,mazatlan-673-mex-unam
+53,Americas,377,acajutla-082c-slv-uhslc
+54,Americas,512,quepos-087b-cri-uhslc
+55,Americas,5,balboa-302a-pan-uhslc
+56,Americas,500,tumaco-303a-col-uhslc
+57,Americas,327,la_libertad-091a-ecu-uhslc
+58,Americas,516,paita-678b-per-uhslc
+59,Americas,532,lobos_de_afuera-084a-per-uhslc
+60,Americas,501,callao-093b-per-uhslc
+61,Americas,485,matarani-094b-per-uhslc
+62,Americas,334,antofagasta-080a-chl-uhslc
+63,Americas,365,valparaiso-081a-chl-uhslc
+64,Americas,289,puerto_montt-684a-chl-uhslc
+65,Americas,398,ushuaia-600a-arg-uhslc
+66,Americas,478,puerto_deseado-286b-arg-uhslc
+67,Americas,317,puerto_madryn-731a-arg-uhslc
+68,Americas,380,mar_del_plata-729b-arg-uhslc
+69,Americas,523,ubatuba-282a-bra-uhslc
+70,Americas,146,salvador-708b-bra-uhslc
+71,Americas,160,fortaleza-283c-bra-uhslc
+72,Americas,414,ile_royale-850a-fra-uhslc
+73,Americas,371,prickley_bay-789a-grd-uhslc
+74,Americas,461,bullen_bay-878a-cuw-uhslc
+75,Americas,373,santa_marta-738a-col-uhslc
+76,Americas,292,el_porvenir-739a-pan-uhslc
+77,Americas,56,limon-268b-cri-uhslc
+78,Americas,339,san_andres-737a-col-uhslc
+79,Americas,23,port_isabel_tx-772a-usa-uhslc
+80,Americas,454,rincon_del_san_jose-8777812-usa-noaa
+81,Americas,43,corpus_cristi_tx-770a-usa-uhslc
+82,Americas,513,aransas_wildlife_refuge-8774230-usa-noaa
+83,Americas,525,sargent-8772985-usa-noaa
+84,Americas,3,galveston_pier_21-775a-usa-uhslc
+85,Americas,45,sabine_pass_n_tx-766a-usa-uhslc
+86,Americas,320,vermilion_bay_b_fearman_nr_intracoastal_city_la-7387050-usa-usgs
+87,Americas,314,lawma-8764227-usa-noaa
+88,Americas,41,grand_isle_la-765a-usa-uhslc
+89,Americas,356,bay_waveland_yacht_club-8747437-usa-noaa
+90,Americas,44,dauphin_island_al-763a-usa-uhslc
+91,Americas,358,pensacola_fl-762a-usa-uhslc
+92,Americas,142,panama_city-8729108-usa-noaa
+93,Americas,37,apalachicola_fl-760a-usa-uhslc
+94,Americas,273,aucilla_river_nr_mouth_near_nutall_rise_fl-2326550-usa-usgs
+95,Americas,253,withlacoochee_r_at_chambers_is_near_yankeetown_fl-2313272-usa-usgs
+96,Americas,22,st_petersburg_fl-759a-usa-uhslc
+97,Americas,31,naples_fl-757a-usa-uhslc
+98,Americas,242,key_west_fl-242a-usa-uhslc
+99,Americas,67,trout_creek_at_mouth_near_key_largo_fl-251253080320100-usa-usgs
+100,Americas,185,settlement_point-257b-bhs-uhslc
+101,Americas,68,s40_t-s40_t-usa-sfwmd
+102,Americas,110,st_lucie_estuary_at_a1a_steele_pt_stuart_fl-2277110-usa-usgs
+103,Americas,51,port_canaveral_fl-774a-usa-uhslc
+104,Americas,30,fernandina_beach-240a-usa-uhslc
+105,Americas,155,hudson_creek_at_meridian_landing_near_meridian_ga-22035975-usa-usgs
+106,Americas,307,fort_pulaski_ga-752a-usa-uhslc
+107,Americas,9,charleston_sc-261b-usa-uhslc
+108,Americas,199,oyster_landing_n_inlet_estuary-8662245-usa-noaa
+109,Americas,19,wilmington_nc-750a-usa-uhslc
+110,Americas,161,beaufort-8656483-usa-noaa
+111,Americas,266,uscg_station_hatteras-8654467-usa-noaa
+112,Americas,40,duck_pier_nc-260a-usa-uhslc
+113,Americas,207,sewells_point-8638610-usa-noaa
+114,Americas,298,wachapreague-8631044-usa-noaa
+115,Americas,18,lewes_de-747a-usa-uhslc
+116,Americas,8,atlantic_city_nj-264a-usa-uhslc
+117,Americas,11,new_york_ny-745a-usa-uhslc
+118,Americas,319,new_haven-8465705-usa-noaa
+119,Americas,16,newport_ri-253a-usa-uhslc
+120,Americas,276,nantucket_ma-743a-usa-uhslc
+121,Americas,518,provincetown_tide_gage_provincetown_ma-420259070105600-usa-usgs
+122,Americas,229,boston_ma-741a-usa-uhslc
+123,Americas,411,fort_point-8423898-usa-noaa
+124,Americas,7,portland_me-252a-usa-uhslc
+125,Americas,355,bar_harbor-8413320-usa-noaa
+126,Americas,15,eastport_me-740a-usa-uhslc
+127,Americas,475,saint_john-65-can-meds
+128,Americas,286,yarmouth-365-can-meds
+129,Americas,176,bedford_institute-491-can-meds
+130,Americas,296,north_sydney-612-can-meds
+131,Americas,347,cap_aux_meules-1970-can-meds
+132,Americas,537,port_hawkesbury-575-can-meds
+133,Americas,439,charlottetown-1700-can-meds
+134,Americas,372,shediac_bay-1805-can-meds
+135,Americas,195,lower_escuminac-2000-can-meds
+136,Americas,202,belledune-2145-can-meds
+137,Americas,249,riviere_au_renard-2330-can-meds
+138,Americas,299,rimouski-2985-can-meds
+139,Americas,262,sept_iles-2780-can-meds
+140,Americas,337,port_aux_basques-665-can-meds
+141,Americas,469,saint_pierre_et_miquelon-115-fra-refmar
+142,Americas,405,argentia-835-can-meds
+143,Americas,162,st_johns-276b-can-uhslc
+144,Americas,270,bonavista-990-can-meds
+145,Americas,381,nain-833a-can-uhslc
+146,Americas,228,churchill-274a-can-uhslc
+147,Americas,550,tuktoyaktuk-6485-can-meds
+148,Europe,540,j61-j61-nld-cmems
+149,Europe,382,lowestoft-low-gbr-cmems
+150,Europe,468,herne_bay-hby-gbr-cco
+151,Europe,325,newhaven-nha-gbr-bodc
+152,Europe,455,sandown_pier-sdp-gbr-cco
+153,Europe,433,weymouth-wey-gbr-cmems
+154,Europe,357,hinkley_point-hin-gbr-bodc
+155,Europe,359,port_isaac-pti-gbr-cco
+156,Europe,456,fishguard-fis-gbr-cmems
+157,Europe,107,arklowharbour-ark-irl-cmems
+158,Europe,291,dunmore_east_harbour-dun-irl-mi_c
+159,Europe,387,castletownbere_port-cas-irl-mi_c
+160,Europe,422,galway_port-gal-irl-mi_c
+161,Europe,447,ballyglass-bal-irl-cmems
+162,Europe,179,killybegs_port-kil-irl-mi_c
+163,Europe,481,portrush-pru-gbr-bodc
+164,Europe,118,tobermory-tob-gbr-bodc
+165,Europe,428,stornoway-sto-gbr-cmems
+166,Europe,473,kinlochbervie-kin-gbr-bodc
+167,Europe,462,wick-wic-gbr-bodc
+168,Europe,498,lerwick-ler-gbr-bodc
+169,Europe,390,aberdeen-abe-gbr-cmems
+170,Europe,430,leith-lei-gbr-bodc
+171,Europe,511,millport-mil-gbr-bodc
+172,Europe,383,portpatrick-por-gbr-cmems
+173,Europe,318,port_eri_isle_of_man-iom-gbr-bodc
+174,Europe,463,holyhead-hol-gbr-bodc
+175,Europe,452,barmouth-bar-gbr-cmems
+176,Europe,460,liverpool-liv-gbr-cmems
+177,Europe,354,workington-wor-gbr-bodc
+178,Europe,457,north_shields-nsh-gbr-bodc
+179,Europe,415,whitby-whi-gbr-cmems
+180,Europe,444,immingham-imm-gbr-cmems
+181,Europe,474,bakar-bak-hrv-uz
+182,Europe,98,venezia-vene-ita-cv
+183,Europe,479,ortona-ort-ita-ispra
+184,Europe,420,sciacca-sci-ita-ispra
+185,Europe,332,reggio_calabria-reg-ita-ispra
+186,Europe,374,ajaccio_aspretto-300-fra-refmar
+187,Europe,427,marina_di_campo-mar-ita-ispra
+188,Europe,450,centuri-807-fra-refmar
+189,Europe,520,genova-gen-ita-ispra
+190,Europe,322,la_figueirette-846-fra-refmar
+191,Europe,413,marseille-824a-fra-uhslc
+192,Europe,360,sete-250-fra-refmar
+193,Europe,268,port_vendres-75-fra-refmar
+194,Europe,388,mahon-mah-esp-cmems
+195,Europe,254,alcudia-alc-esp-cmems
+196,Europe,294,barcelona-bar-esp-cmems
+197,Europe,304,tarragona-tar-esp-cmems
+198,Europe,256,valencia-val-esp-cmems
+199,Europe,236,ibiza-ibi-esp-cmems
+200,Europe,251,alicante_i_outer_harbour-alio-esp-da_mm
+201,Europe,375,almeria-alm-esp-cmems
+202,Europe,393,melilla-mel-esp-cmems
+203,Europe,219,motril-mot-esp-cmems
+204,Europe,306,malaga-mal-esp-cmems
+205,Europe,341,algeciras-alg-esp-cmems
+206,Europe,264,huelva-hue-esp-cmems
+207,Europe,528,nazare-naz-prt-cmems
+208,Europe,509,leixoes-lei-prt-cmems
+209,Europe,151,marin-mar-esp-cmems
+210,Europe,310,coruna-cor-esp-cmems
+211,Europe,244,gijon-gij-esp-cmems
+212,Europe,232,santander-san-esp-cmems
+213,Europe,506,saint_jean_de_luz_socoa-95-fra-refmar
+214,Europe,502,arcachon_eyrac-190-fra-refmar
+215,Europe,349,la_rochelle_la_pallice-34-fra-refmar
+216,Europe,250,nantes_usine_brulee-399-fra-refmar
+217,Europe,191,le_crouesty-185-fra-refmar
+218,Europe,295,brest-822a-fra-uhslc
+219,Europe,241,saint_malo-410-fra-refmar
+220,Europe,338,cherbourg-13-fra-refmar
+221,Europe,436,le_havre-4-fra-refmar
+222,Europe,283,dieppe-24-fra-refmar
+223,Europe,187,dunkerque-2-fra-refmar
+224,Europe,409,cadzand-cadzd-nld-rws
+225,Europe,408,maassluis-maasss-nld-rws
+226,Europe,493,petten_zuid-pettzd-nld-rws
+227,Europe,542,k141-k14-nld-cmems
+228,Europe,407,west_terschelling-westtslg-nld-rws
+229,Europe,548,a121-a12-nld-cmems
+230,Europe,508,f3platform-f3p-nld-cmems
+231,Europe,215,borkum_fischerbalje-bor-deu-bfg
+232,Europe,111,bhv_alter_leuchtturm-4098-deu-wsv
+233,Europe,112,helgoland-84-deu-wsv
+234,Europe,480,dagebuell-dag-deu-cmems
+235,Europe,278,esbjerg-esb-dnk-dmi
+236,Europe,534,thyboronkyst-thy-dnk-cmems
+237,Europe,353,frederikshavn-fre-dnk-cmems
+238,Europe,280,udbyhoej-udb-dnk-cmems
+239,Europe,293,holbaek-hol-dnk-cmems
+240,Europe,275,hov-hov-dnk-cmems
+241,Europe,503,assens-ass-dnk-cmems
+242,Europe,350,eckernfoerde-eck-deu-cmems
+243,Europe,490,bandholm-ban-dnk-cmems
+244,Europe,78,travemunde-tra-deu-bfg
+245,Europe,80,warnemunde-war-deu-bfg
+246,Europe,79,greifswald_wiek-gre-deu-bfg
+247,Europe,417,ustka-ust-pol-cmems
+248,Europe,424,gdansk-gda-pol-cmems
+249,Europe,465,daugavgriva-dau-lva-cmems
+250,Europe,483,parnu-par-est-cmems
+251,Europe,364,rohukula-roh-est-cmems
+252,Europe,394,tallinn-tal-est-cmems
+253,Europe,545,sillamae-sil-est-cmems
+254,Europe,464,kronstadt-kro-rus-cmems
+255,Europe,82,hamina_pitajansaari-134254-fin-fmi
+256,Europe,84,helsinki_kaivopuisto-132310-fin-fmi
+257,Europe,83,hanko_pikku_kolalahti-134253-fin-fmi
+258,Europe,91,turku_ruissalo_saaronniemi-134225-fin-fmi
+259,Europe,81,foglo_degerby-134252-fin-fmi
+260,Europe,89,pori_mantyluoto_kallo-134266-fin-fmi
+261,Europe,85,kaskinen_adskar-134251-fin-fmi
+262,Europe,90,vaasa_vaskiluoto-134223-fin-fmi
+263,Europe,88,pietarsaari_leppaluoto-134250-fin-fmi
+264,Europe,87,oulu_toppila-134248-fin-fmi
+265,Europe,86,kemi_ajos-100539-fin-fmi
+266,Europe,72,furuogrund-2055-swe-smhi
+267,Europe,70,ratan-2056-swe-smhi
+268,Europe,400,skagsudde_sjov-35138-swe-smhi
+269,Europe,235,spikarna-2061-swe-smhi
+270,Europe,126,forsmark-2179-swe-smhi
+271,Europe,125,stockholm-2069-swe-smhi
+272,Europe,75,marviken-2076-swe-smhi
+273,Europe,257,visby-2080-swe-smhi
+274,Europe,74,oskarshamn-2085-swe-smhi
+275,Europe,106,kungsholmsfort-kun-swe-cmems
+276,Europe,77,simrishamn-2320-swe-smhi
+277,Europe,73,klagshamn-2095-swe-smhi
+278,Europe,343,halmstad_sjov-35115-swe-smhi
+279,Europe,76,ringhals-2105-swe-smhi
+280,Europe,71,smogen-2111-swe-smhi
+281,Europe,97,helgeroa-hro-nor-nhs
+282,Europe,14,tregde-804a-nor-uhslc
+283,Europe,212,stavanger-svg-nor-nhs
+284,Europe,153,bergen-bgo-nor-nhs
+285,Europe,504,northcormorant-nor-gbr-cmems
+286,Europe,92,maloy-may-nor-nhs
+287,Europe,230,alesund-aes-nor-nhs
+288,Europe,93,kristiansund-ksu-nor-nhs
+289,Europe,221,mausund-msu-nor-nhs
+290,Europe,311,trondheim-trd-nor-nhs
+291,Europe,96,rorvik-rvk-nor-nhs
+292,Europe,170,bodo-boo-nor-nhs
+293,Europe,150,kabelvag-kab-nor-nhs
+294,Europe,47,andenes-800a-nor-uhslc
+295,Europe,94,tromso-tos-nor-nhs
+296,Europe,95,hammerfest-hft-nor-nhs
+297,Europe,149,honningsvag-hvg-nor-nhs
+298,Europe,141,vardo-805a-nor-uhslc
+299,East and South Asia (mainland),136,abashiri-347a-jpn-uhslc
+300,East and South Asia (mainland),297,nemuroko-0133-jpn-jodc_pahb
+301,East and South Asia (mainland),123,kushiro-ma04-jpn-jodc_jma
+302,East and South Asia (mainland),210,monbetsuko-1609-jpn-jodc_pahb
+303,East and South Asia (mainland),285,esashiko-1615-jpn-jodc_pahb
+304,East and South Asia (mainland),135,wakkanai-360a-jpn-uhslc
+305,East and South Asia (mainland),476,rumoiko-0132-jpn-jodc_pahb
+306,East and South Asia (mainland),138,otaru-ma77-jpn-jodc_jma
+307,East and South Asia (mainland),196,shiraoiko-1625-jpn-jodc_pahb
+308,East and South Asia (mainland),181,okushiriko-1621-jpn-jodc_pahb
+309,East and South Asia (mainland),124,hakodate-ma06-jpn-jodc_jma
+310,East and South Asia (mainland),395,urakawako-1612-jpn-jodc_pahb
+311,East and South Asia (mainland),234,kujiko-0111-jpn-jodc_pahb
+312,East and South Asia (mainland),217,asamushi-gs06-jpn-jodc_giaj
+313,East and South Asia (mainland),131,fukaura-ma57-jpn-jodc_jma
+314,East and South Asia (mainland),193,oga-gs14-jpn-jodc_giaj
+315,East and South Asia (mainland),165,tobishima-gs25-jpn-jodc_giaj
+316,East and South Asia (mainland),65,niigatakonishiko-0103-jpn-jodc_pahb
+317,East and South Asia (mainland),203,kashiwazaki-gs08-jpn-jodc_giaj
+318,East and South Asia (mainland),66,nanaoko-0106-jpn-jodc_pahb
+319,East and South Asia (mainland),386,mikuni-gs12-jpn-jodc_giaj
+320,East and South Asia (mainland),218,chiba-hd06-jpn-jodc_jcg
+321,East and South Asia (mainland),134,mera-352a-jpn-uhslc
+322,East and South Asia (mainland),290,uchiura-ma18-jpn-jodc_jma
+323,East and South Asia (mainland),127,omaezaki-ma20-jpn-jodc_jma
+324,East and South Asia (mainland),129,nagoya-ma22-jpn-jodc_jma
+325,East and South Asia (mainland),115,owase-ma24-jpn-jodc_jma
+326,East and South Asia (mainland),64,maizuru-ma55-jpn-jodc_jma
+327,East and South Asia (mainland),61,kobe-ma31-jpn-jodc_jma
+328,East and South Asia (mainland),117,shirahama-ma27-jpn-jodc_jma
+329,East and South Asia (mainland),60,komatsushima-ma36-jpn-jodc_jma
+330,East and South Asia (mainland),59,uno-ma33-jpn-jodc_jma
+331,East and South Asia (mainland),62,murotomisaki-ma37-jpn-jodc_jma
+332,East and South Asia (mainland),113,tosashimizu-ma39-jpn-jodc_jma
+333,East and South Asia (mainland),139,saeki-ma86-jpn-jodc_jma
+334,East and South Asia (mainland),120,aburatsu-ma41-jpn-jodc_jma
+335,East and South Asia (mainland),205,nishinoomote-hd21-jpn-jodc_jcg
+336,East and South Asia (mainland),240,nakano_shima-345a-jpn-uhslc
+337,East and South Asia (mainland),109,makurazaki-ma43-jpn-jodc_jma
+338,East and South Asia (mainland),63,kuchinotsu-ma48-jpn-jodc_jma
+339,East and South Asia (mainland),114,fukue-ma50-jpn-jodc_jma
+340,East and South Asia (mainland),159,hiradoseto-9042-jpn-jodc_pahb
+341,East and South Asia (mainland),57,hakata-hd18-jpn-jodc_jcg
+342,East and South Asia (mainland),403,ubeko-8412-jpn-jodc_pahb
+343,East and South Asia (mainland),171,susa-gs16-jpn-jodc_giaj
+344,East and South Asia (mainland),122,kure-hd13-jpn-jodc_jcg
+345,East and South Asia (mainland),177,tajiri-gs10-jpn-jodc_giaj
+346,East and South Asia (mainland),58,saigo-ma54-jpn-jodc_jma
+347,East and South Asia (mainland),156,tsushimahidakatsu-ma85-jpn-jodc_jma
+348,East and South Asia (mainland),531,keelung-341a-chn-uhslc
+349,East and South Asia (mainland),546,kaohsiung-340a-chn-uhslc
+350,East and South Asia (mainland),192,hong_kong-329b-hkg-uhslc
+351,East and South Asia (mainland),434,qui_nhon-381b-vnm-uhslc
+352,East and South Asia (mainland),197,vung_tau-383b-vnm-uhslc
+353,East and South Asia (mainland),188,ko_lak-328a-tha-uhslc
+354,East and South Asia (mainland),237,tanjong_pagar-699a-sgp-uhslc
+355,East and South Asia (mainland),472,langkawi-142a-mys-uhslc
+356,East and South Asia (mainland),245,ko_taphao_noi-148a-tha-uhslc
+357,East and South Asia (mainland),492,akyab_sittwe-907a-mmr-uhslc
+358,East and South Asia (mainland),412,chittagong-124a-bgd-uhslc
+359,East and South Asia (mainland),529,colombo-115c-lka-uhslc
+360,East and South Asia (mainland),521,karachi-147b-pak-uhslc
+361,East and South Asia (mainland),533,chabahar-915a-irn-uhslc
+362,East and South Asia (mainland),344,muscat-110b-omn-uhslc
+363,East and South Asia (mainland),366,masirah-113a-omn-uhslc
+364,East and South Asia (mainland),489,salalah-114a-omn-uhslc
+365,Africa,549,djibouti-119a-dji-uhslc
+366,Africa,53,lamu-149b-ken-uhslc
+367,Africa,345,mombasa-101a-ken-uhslc
+368,Africa,384,zanzibar-151a-tza-uhslc
+369,Africa,538,richards_bay-188a-zaf-uhslc
+370,Africa,421,durban-181a-zaf-uhslc
+371,Africa,536,east_london-187a-zaf-uhslc
+372,Africa,402,port_elizabeth-184a-zaf-uhslc
+373,Africa,522,knysna-186a-zaf-uhslc
+374,Africa,519,mossel_bay-185a-zaf-uhslc
+375,Africa,495,simons_town-221a-zaf-uhslc
+376,Africa,544,port_nolloth-701a-zaf-uhslc
+377,Africa,274,dakar-223e-sen-uhslc
+378,Australia and New Zealand,220,bunbury-62190-aus-bom
+379,Australia and New Zealand,367,caddadup-dvcad01-aus-bom
+380,Australia and New Zealand,225,hillarys-132a-aus-uhslc
+381,Australia and New Zealand,376,jurien_bay-jujur01-aus-bom
+382,Australia and New Zealand,211,geraldton-62290-aus-bom
+383,Australia and New Zealand,404,carnarvon-167a-aus-uhslc
+384,Australia and New Zealand,397,exmouth-62435-aus-bom
+385,Australia and New Zealand,321,onslow_beadon_creek-62470-aus-bom
+386,Australia and New Zealand,147,port_hedland-169a-aus-uhslc
+387,Australia and New Zealand,385,broome-166a-aus-uhslc
+388,Australia and New Zealand,263,darwin-168a-aus-uhslc
+389,Australia and New Zealand,378,groote_eylandt-145a-aus-uhslc
+390,Australia and New Zealand,517,mornington_island-h074011a-aus-bom
+391,Australia and New Zealand,323,karumba-63580-aus-bom
+392,Australia and New Zealand,169,weipa_humbug_point-63620-aus-bom
+393,Australia and New Zealand,246,thursday_island-58170-aus-bom
+394,Australia and New Zealand,288,cooktown-h066003a-aus-bom
+395,Australia and New Zealand,238,cairns-59060-aus-bom
+396,Australia and New Zealand,140,mourilyan_harbour-59140-aus-bom
+397,Australia and New Zealand,313,lucinda_offshore-59200-aus-bom
+398,Australia and New Zealand,213,cape_ferguson-h033007a-aus-bom
+399,Australia and New Zealand,309,bowen-59320-aus-bom
+400,Australia and New Zealand,305,mackay_outer_harbour-59510-aus-bom
+401,Australia and New Zealand,348,rosslyn_bay-330a-aus-uhslc
+402,Australia and New Zealand,172,south_trees-h052026a-aus-bom
+403,Australia and New Zealand,209,bundaberg_burnett_heads-59820-aus-bom
+404,Australia and New Zealand,222,urangan-59850-aus-bom
+405,Australia and New Zealand,102,mooloolaba-59950-aus-bom
+406,Australia and New Zealand,180,brisbane-331a-aus-uhslc
+407,Australia and New Zealand,103,brunswick_heads-202403-aus-bom
+408,Australia and New Zealand,132,yamba-60130-aus-bom
+409,Australia and New Zealand,105,coffs_harbour-205470-aus-bom
+410,Australia and New Zealand,121,port_macquarie-207420-aus-bom
+411,Australia and New Zealand,330,forster-209402-aus-bom
+412,Australia and New Zealand,157,newcastle-60310-aus-bom
+413,Australia and New Zealand,104,sydney_port_jackson-213470-aus-bom
+414,Australia and New Zealand,101,port_kembla-60420-aus-bom
+415,Australia and New Zealand,214,ulladulla-216471-aus-bom
+416,Australia and New Zealand,99,eden-60530-aus-bom
+417,Australia and New Zealand,431,port_welshpool_pier-60590-aus-bom
+418,Australia and New Zealand,164,burnie-344a-aus-uhslc
+419,Australia and New Zealand,204,hobart-339a-aus-uhslc
+420,Australia and New Zealand,227,melbourne_williamstown-60780-aus-bom
+421,Australia and New Zealand,265,lorne-60790-aus-bom
+422,Australia and New Zealand,261,portland_victoria-129a-aus-uhslc
+423,Australia and New Zealand,174,port_adelaide_outer_harbor-61600-aus-bom
+424,Australia and New Zealand,316,wallaroo-61780-aus-bom
+425,Australia and New Zealand,287,port_pirie-61800-aus-bom
+426,Australia and New Zealand,326,thevenard-128a-aus-uhslc
+427,Australia and New Zealand,315,esperance-176a-aus-uhslc
+428,Australia and New Zealand,419,bremer_bay-bbbre01-aus-bom
+429,Australia and New Zealand,445,albany-62120-aus-bom
+430,Australia and New Zealand,158,tauranga-073a-nzl-uhslc
+431,Australia and New Zealand,258,gisborne-078b-nzl-uhslc
+432,Australia and New Zealand,200,napier-668a-nzl-uhslc
+433,Australia and New Zealand,243,wellington-071a-nzl-uhslc
+434,Australia and New Zealand,410,taranaki-076a-nzl-uhslc
+435,Australia and New Zealand,173,marsden_point-398a-nzl-uhslc
+436,Australia and New Zealand,471,jackson-403b-nzl-uhslc
+437,Australia and New Zealand,300,nelson-077a-nzl-uhslc
+438,Australia and New Zealand,352,lyttelton-667a-nzl-uhslc
+439,Australia and New Zealand,440,timaru-665a-nzl-uhslc
+440,Australia and New Zealand,363,port_chalmers-669a-nzl-uhslc
+441,Australia and New Zealand,346,bluff-072a-nzl-uhslc
+442,Antarctic,459,rothera-832a-gbr-uhslc
+443,Antarctic,252,faraday-700a-ata-uhslc
+444,Antarctic,510,base_prat-730b-chl-uhslc
+445,Islands,198,lubang-655a-phl-uhslc
+446,Islands,324,subic_bay-382a-phl-uhslc
+447,Islands,182,currimao-654a-phl-uhslc
+448,Islands,547,legaspi-371a-phl-uhslc
+449,Islands,226,ishigaki-365a-jpn-uhslc
+450,Islands,152,yonaguni-ma76-jpn-jodc_jma
+451,Islands,130,naha-ma44-jpn-jodc_jma
+452,Islands,133,naze-359a-jpn-uhslc
+453,Islands,231,minamidaito-ma82-jpn-jodc_jma
+454,Islands,239,chichijima-047a-jpn-uhslc
+455,Islands,137,minamitorishima-049a-jpn-uhslc
+456,Islands,425,saipan-028b-usa-uhslc
+457,Islands,148,apra_harbor_guam-053a-usa-uhslc
+458,Islands,303,yap-008b-fsm-uhslc
+459,Islands,328,malakal-007b-plw-uhslc
+460,Islands,466,bitung-033a-idn-uhslc
+461,Islands,342,ambon-133b-idn-uhslc
+462,Islands,302,saumlaki-420a-idn-uhslc
+463,Islands,451,lombrum_manus_is-400a-png-uhslc
+464,Islands,505,kapingamarangi-029a-fsm-uhslc
+465,Islands,443,pohnpei-001c-fsm-uhslc
+466,Islands,168,kwajalein-055a-mhl-uhslc
+467,Islands,49,majuro-005b-mhl-uhslc
+468,Islands,279,tarawa_betio-002d-kir-uhslc
+469,Islands,437,nauru-004b-nru-uhslc
+470,Islands,391,honiara-009b-slb-uhslc
+471,Islands,201,port_vila-046b-vut-uhslc
+472,Islands,477,lifou-109-fra-refmar
+473,Islands,453,mare-418-fra-refmar
+474,Islands,406,ouinne-334-fra-refmar
+475,Islands,524,hienghene-429-fra-refmar
+476,Islands,100,lord_howe_island-57720-aus-bom
+477,Islands,167,lautoka-402a-fji-uhslc
+478,Islands,308,suva-018b-fji-uhslc
+479,Islands,426,leava-501-fra-refmar
+480,Islands,497,mata_utu-276-fra-refmar
+481,Islands,335,apia-401b-wsm-uhslc
+482,Islands,25,pago_pago-056a-asm-uhslc
+483,Islands,543,alofi-598a-niu-uhslc
+484,Islands,190,nuku_alofa-038a-ton-uhslc
+485,Islands,351,funafuti-025b-tuv-uhslc
+486,Islands,541,kanton-013b-kir-uhslc
+487,Islands,333,palmyra_island-043b-usa-uhslc
+488,Islands,499,christmas-011b-aus-uhslc
+489,Islands,233,penrhyn-024a-cok-uhslc
+490,Islands,435,rangiroa-78-fra-refmar
+491,Islands,281,papeete-015b-fra-uhslc
+492,Islands,448,tubuai_60minute-tub-fra-cmems
+493,Islands,527,makemo-586-fra-refmar
+494,Islands,496,hiva_oa-017b-fra-uhslc
+495,Islands,48,nuku_hiva-031a-fra-uhslc
+496,Islands,488,rikitea-2969-fra-refmar
+497,Islands,50,rarotonga-023b-cok-uhslc
+498,Islands,362,johnston-052a-usa-uhslc
+499,Islands,515,french_frigate-014b-usa-uhslc
+500,Islands,29,nawiliwili-058a-usa-uhslc
+501,Islands,2,honolulu_hawaii-057b-usa-uhslc
+502,Islands,26,kahului-059a-usa-uhslc
+503,Islands,331,kawaihae-552a-usa-uhslc
+504,Islands,389,hilo_hawaii-060a-usa-uhslc
+505,Islands,24,midway-050a-usa-uhslc
+506,Islands,28,wake-051a-usa-uhslc
+507,Islands,423,easter-022c-chl-uhslc
+508,Islands,392,san_felix-035a-chl-uhslc
+509,Islands,216,juan_fernandez-021b-chl-uhslc
+510,Islands,224,santa_cruz-030a-ecu-uhslc
+511,Islands,361,portu_prince-799a-hti-uhslc
+512,Islands,486,puerto_plata-777a-dom-uhslc
+513,Islands,55,mona_is_pr-267a-usa-uhslc
+514,Islands,432,magueyes_island_pr-246a-usa-uhslc
+515,Islands,39,san_juan_pr-245a-usa-uhslc
+516,Islands,491,esperanza_pr-733a-pri-uhslc
+517,Islands,429,christiansted_vi-258a-usa-uhslc
+518,Islands,441,pointe_pitre-272a-fra-uhslc
+519,Islands,329,fort_de_france-271a-fra-uhslc
+520,Islands,470,bermuda-259b-gbr-uhslc
+521,Islands,401,ponta_delgada-211a-prt-uhslc
+522,Islands,399,lapalma-lap-esp-cmems
+523,Islands,282,elhierro-elh-esp-cmems
+524,Islands,312,gomera-gom-esp-cmems
+525,Islands,247,tenerife-ten-esp-cmems
+526,Islands,379,laspalmas-las-esp-cmems
+527,Islands,269,arrecife-arr-esp-cmems
+528,Islands,54,palmeira-235a-cpv-uhslc
+529,Islands,446,tubuai-113-fra-refmar
+530,Islands,539,king_edward_point-kin-gbr-noc
+531,Islands,128,reykjavik-reyk-isl-icg
+532,Islands,514,dzaoudzi-30-fra-refmar
+533,Islands,340,reunion-164a-fra-uhslc
+534,Islands,368,port_louis-103c-mus-uhslc
+535,Islands,487,rodrigues-105a-mus-uhslc
+536,Islands,301,diego_garcia-104d-gbr-uhslc
+537,Islands,166,gan-109a-mdv-uhslc
+538,Islands,484,male_hulule-108b-mdv-uhslc
+539,Islands,416,hanimaadhoo-117b-mdv-uhslc
+540,Islands,248,pt_la_rue-121a-syc-uhslc
+541,Islands,154,sabang-123a-idn-uhslc
+542,Islands,369,sibolga-122b-idn-uhslc
+543,Islands,163,padang-107b-idn-uhslc
+544,Islands,396,christmas-170a-kir-uhslc
+545,Islands,494,cilicap-162b-idn-uhslc
+546,Islands,272,prigi-125a-idn-uhslc
+547,Islands,482,benoa-163b-idn-uhslc
+548,Islands,449,lembar-419a-idn-uhslc
+549,Islands,418,cocos-171a-aus-uhslc
+550,Islands,183,nylesund-823a-nor-uhslc
